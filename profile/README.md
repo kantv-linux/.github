@@ -87,7 +87,7 @@ quickshell[<a href="https://github.com/kan-linux/quickshell"         style="text
 - `[2026 Oct 10]` [Kan-Linux v0.2.7 released](https://github.com/kan-linux/kan/releases/tag/v0.2.7) (weekly version)
 - `[2026 Oct 01]` [Kan-Linux v0.2.6 released](https://github.com/kan-linux/kan/releases/tag/v0.2.6) (weekly version)
 - `[2026 Sep 17]` re-launch dev activitiy of Kan-Linux
-- `[2024 Sep 14]` first touch with [Omarchy-Linux/Omarchy desktop shell](https://github.com/omacom/omarchy)
+- `[2026 Sep 14]` first touch with [Omarchy-Linux/Omarchy desktop shell](https://github.com/omacom/omarchy)
 - `[2026 May 31]` back to Github and re-launch dev activity of [ggml-hexagon](https://github.com/kan-linux/ggml-hexagon)
 - `[2025 Jul 14]` completely left llama.cpp community
 - `[2025 Mar 11]` submit [PR-12326](https://github.com/ggml-org/llama.cpp/pull/12326) to upstream llama.cpp
