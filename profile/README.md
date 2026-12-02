@@ -84,8 +84,8 @@ quickshell[<a href="https://github.com/kan-linux/quickshell"         style="text
 - `[2026 Oct 17]` [Kan-Linux v0.2.8 released](https://github.com/kan-linux/kan/releases/tag/v0.2.8) (weekly version)
 - `[2026 Oct 10]` [Kan-Linux v0.2.7 released](https://github.com/kan-linux/kan/releases/tag/v0.2.7) (weekly version)
 - `[2026 Oct 01]` [Kan-Linux v0.2.6 released](https://github.com/kan-linux/kan/releases/tag/v0.2.6) (weekly version)
-- `[2025 May 24]` [release KanTV v1.6.10](https://github.com/kantv-ai/kantv/releases/tag/kantv-1.6.10)
-- `[2025 May 02]` [release KanTV v1.6.8](https://github.com/kantv-ai/kantv/releases/tag/kantv-1.6.8)
+- `[2026 Sep]`    re-launch Kan-Linux
+- `[2026 May 31]` back to Github and re-launch ggml-hexagon
 - `[2025 Mar 11]` submit [PR-12326](https://github.com/ggml-org/llama.cpp/pull/12326) to upstream llama.cpp
 - `[2025 Feb 12]` create Github org repo and re-launch dev activity of project kantv and [ggml-qnn](https://github.com/zhouwg/ggml-hexagon/discussions/18)(rename to ggml-hexagon since 2025 March 19)
 - `[2025 Jan 29]` back to Github and llama.cpp community due to DeepSeek-R1
