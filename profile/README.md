@@ -1,53 +1,105 @@
-KanTV-AI is a volunteer project.
+## Overview
 
-KanTV-AI focus on <b>learning/studying/practising</b> device-AI tech in <b>real application</b> & <b>real scenario</b> on <b>ANY</b> mainstream <b>Android phone</b> equipped with <b>high-end</b> mobile SoC(such as Snapdragon 8Gen3, Snapdragon 8Elite or customized 8Gen3/8Elite......).
+The main goal of Kan-Linux is to build a concise, secure and Agent-first Linux distro at the edge --- locally and in the cloud. The goal of security is not to build an unbreakable Linux distro, but to minimize TCB/attack surface and maximize SBOM/supply-chain security. 
 
-The Project KanTV is <b>mainly powered</b> by [llama.cpp](https://github.com/ggml-org/llama.cpp) + [whisper.cpp](https://github.com/ggml-org/whisper.cpp) +  [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) + [FFmpeg](https://www.ffmpeg.org/) + [opencv-mobile](https://github.com/nihui/opencv-mobile). the core AI engine is driven by [ggml](https://github.com/ggml-org/ggml), we'd like to [make contributions](https://github.com/ggml-org/llama.cpp/pull/12326) to upstream project llama.cpp.
+The kan-linux organization on Github develops and supports the kan-linux and related projects.
 
-### Software arch
-![Image](https://github.com/user-attachments/assets/32227392-abdf-4760-be3d-a19d48d478ff)
+```mermaid
+
+graph TD;
+LiveISO --> kan
+LiveISO --> installer
+
+kan --> build
+kan --> toolchain
+kan --> system
+kan --> vendor
+kan --> kernel
+kan --> frameworks
+kan --> external
+
+frameworks --> mesa
+frameworks --> ffmpeg
+frameworks --> llama.cpp
+frameworks --> gtk4
+frameworks --> qt6
+
+mesa --> wayland
+
+wayland   --> Hyprland
+wayland   --> quickshell
+
+ffmpeg  --> ffmpeg_src
+ffmpeg  --> ffmpeg_deps
+
+
+llama.cpp --> agents
+
+external --> shell
+external --> apps
+
+shell --> omarchy_desktop_shell
+shell --> noctalia
+
+
+apps --> strata
+apps --> firefox
+apps --> wireshark
+apps --> gimp
+
+LiveISO[<span style="font-size:20px;">LiveISO</span>];
+kan[<a href="https://github.com/kan-linux/kan"         style="text-decoration:none;">kan</a>     <br><span style="font-size:10px;">Monorepo of Kan-Linux</span>];
+
+installer[<a href="https://github.com/kan-linux/installer"         style="text-decoration:none;">installer</a>     <br><span style="font-size:10px;">Installer of KanLinux</span>];
+
+kernel[<a href="https://github.com/kan-linux/kernel"         style="text-decoration:none;">kernel</a> ];
+
+
+llama.cpp[<a href="https://github.com/kan-linux/ggml-hexagon/discussions/84"         style="text-decoration:none;">llama.cpp</a>     <br><span style="font-size:10px;"> customized llama.cpp for Kan-Linux</span>];
+
+
+Hyprland[<a href="https://github.com/kan-linux/Hyprland"         style="text-decoration:none;">Hyprland</a>    </span>];
+
+omarchy_desktop_shell[<a href="https://github.com/kan-linux/omarchy"         style="text-decoration:none;">Omarchy-desktop-shell</a>    </span>];
+
+noctalia[<a href="https://github.com/kan-linux/noctalia"         style="text-decoration:none;">noctalia</a>    </span>];
+
+strata[<a href="https://github.com/kan-linux/strata"         style="text-decoration:none;">strata</a> <br><span style="font-size:10px;"> File Manager </span>];
+
+
+
+quickshell[<a href="https://github.com/kan-linux/quickshell"         style="text-decoration:none;">quickshell</a>     <br><span style="font-size:10px;"> QuickShell Git mirror</span>];
+
+```
+
 
 ### News
-- `[2025 May 24]` [release v1.6.10](https://github.com/kantv-ai/kantv/releases/tag/kantv-1.6.10)
-- `[2025 May 02]` [release v1.6.8](https://github.com/kantv-ai/kantv/releases/tag/kantv-1.6.8)
-- `[2025 Mar 11]` [submit ggml-hexagon PR to upstream llama.cpp](https://github.com/ggml-org/llama.cpp/pull/12326)
-- `[2025 Feb 12]` create kantv-ai in github and re-launch dev activity of project kantv and [ggml-qnn](https://github.com/zhouwg/ggml-hexagon/discussions/18)(rename to ggml-hexagon since 2025 March 19)
-<!--
-- `[2025 Jan 29]` back to Github and llama.cpp community due to DeepSeek-R1
-- `[2024 Jul 18]` completely left Github and llama.cpp community
-- `[2024 Mar 29]` [PoC:Add Qualcomm mobile SoC native backend for GGML](https://github.com/kantv-ai/kantv/issues/121)
-- `[2024 Mar 05]` [first touch with whisper.cpp](https://github.com/kantv-ai/kantv/issues/64)
-- `[2024 Feb 22]` first touch with ggml/device-AI tech
--->
+- `[2026 Nov 28]` [Kan-Linux v0.3.4 released](https://github.com/kan-linux/kan/releases/tag/v0.3.4) (LTS version)
+- `[2026 Nov 21]` [Kan-Linux v0.3.3 released](https://github.com/kan-linux/kan/releases/tag/v0.3.3) (weekly version)
+- `[2026 Nov 14]` [Kan-Linux v0.3.2 released](https://github.com/kan-linux/kan/releases/tag/v0.3.2) (milestone version)
+- `[2026 Nov 09]`Kan-Linux achieved full self-hosting for the first time at 15:20 (UTC+0800) on Nov 09, 2026 
+- `[2026 Nov 07]` [Kan-Linux v0.3.1 released](https://github.com/kan-linux/kan/releases/tag/v0.3.1) (weekly version)
+- `[2026 Oct 31]` [Kan-Linux v0.3.0 released](https://github.com/kan-linux/kan/releases/tag/v0.3.0) (weekly version)
+- `[2026 Oct 24]` [Kan-Linux v0.2.9 released](https://github.com/kan-linux/kan/releases/tag/v0.2.9) (weekly version)
+- `[2026 Oct 17]` [Kan-Linux v0.2.8 released](https://github.com/kan-linux/kan/releases/tag/v0.2.8) (weekly version)
+- `[2026 Oct 10]` [Kan-Linux v0.2.7 released](https://github.com/kan-linux/kan/releases/tag/v0.2.7) (weekly version)
+- `[2026 Oct 01]` [Kan-Linux v0.2.6 released](https://github.com/kan-linux/kan/releases/tag/v0.2.6) (weekly version)
 
-### the KanTV way
+
+
+## Quick Start
+
+https://github.com/kan-linux/kan/discussions/54
+
+### the Kan-Linux way
 
 - Simple is beautiful
 
    we believe the philosophy of "<b>simple is beautiful</b>" which <b>comes from the great Unix</b>.
 
 - Make it run, then make it right, then make it fast
-<!--
-  - this is a practical approach in R&D activity
-  - a [candicated PR(a specified llama.cpp backend for Qualcomm Hexagon NPU)](https://github.com/ggml-org/llama.cpp/pull/12326) could run and right at the moment on Qualcomm high-end mobile SoC based Android phone.
-  - this approach also used in Project KanTV(all efforts in Project KanTV will be used in <b>real scenario</b> in real Android APK on Android phone equipped with Qualcomm's <b>state-of-the-art</b> 8Elite/<b>8Elite2/8Elite3</b>/8Elite4/... mobile SoC.
--->
+
 - Explore and have fun!
   
   we believe the philosophy of <b>try crazy ideas, build wild demos, and push the edge of what’s possible</b>(which is one of the core spirits of ggml-way).
-
-- Universal values
-
-  we respect the rule-based (International) order and we respect the IPR, we also respect the fact.
-
-### Roadmap
-
-https://github.com/kantv-ai/kantv/discussions/262
-
-### Contribution
-- report issues and contribute PR to KanTV-AI are both greatly welcomed.
-
-### Collaboration
-
-- domain tech experts and AI experts are greatly welcomed to join kantv-ai.
 
