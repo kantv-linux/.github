@@ -102,7 +102,7 @@ quickshell[<a href="https://github.com/kan-linux/quickshell"         style="text
 
 https://github.com/kan-linux/kan/discussions/54
 
-### the Kan-Linux way
+## The Kan-Linux way
 
 - Simple is beautiful
 
