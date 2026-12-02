@@ -85,6 +85,15 @@ quickshell[<a href="https://github.com/kan-linux/quickshell"         style="text
 - `[2026 Oct 10]` [Kan-Linux v0.2.7 released](https://github.com/kan-linux/kan/releases/tag/v0.2.7) (weekly version)
 - `[2026 Oct 01]` [Kan-Linux v0.2.6 released](https://github.com/kan-linux/kan/releases/tag/v0.2.6) (weekly version)
 
+- `[2025 May 24]` [release v1.6.10](https://github.com/kantv-ai/kantv/releases/tag/kantv-1.6.10)
+- `[2025 May 02]` [release v1.6.8](https://github.com/kantv-ai/kantv/releases/tag/kantv-1.6.8)
+- `[2025 Mar 11]` [submit ggml-hexagon PR to upstream llama.cpp](https://github.com/ggml-org/llama.cpp/pull/12326)
+- `[2025 Feb 12]` create kantv-ai in github and re-launch dev activity of project kantv and [ggml-qnn](https://github.com/zhouwg/ggml-hexagon/discussions/18)(rename to ggml-hexagon since 2025 March 19)
+- `[2025 Jan 29]` back to Github and llama.cpp community due to DeepSeek-R1
+- `[2024 Jul 18]` completely left Github and llama.cpp community
+- `[2024 Mar 29]` [PoC:Add Qualcomm mobile SoC native backend for GGML](https://github.com/kantv-ai/kantv/issues/121)
+- `[2024 Mar 05]` [first touch with whisper.cpp](https://github.com/kantv-ai/kantv/issues/64)
+- `[2024 Feb 22]` first touch with ggml/llama.cpp
 
 
 ## Quick Start
