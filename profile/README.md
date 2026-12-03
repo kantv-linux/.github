@@ -90,7 +90,7 @@ quickshell[<a href="https://github.com/kan-linux/quickshell"         style="text
 - `[2026 Sep 14]` first touch with [Omarchy-Linux/Omarchy desktop shell](https://github.com/omacom/omarchy)
 - `[2026 May 31]` back to Github and re-launch dev activity of [ggml-hexagon](https://github.com/kan-linux/ggml-hexagon)
 - `[2025 Jul 14]` completely left llama.cpp community
-- `[2025 Mar 11]` submit [PR-12326](https://github.com/ggml-org/llama.cpp/pull/12326) to upstream llama.cpp
+- `[2025 Mar 11]` submit 99% hand-written [PR-12326](https://github.com/ggml-org/llama.cpp/pull/12326) to upstream llama.cpp
 - `[2025 Feb 12]` create this Github organization and re-launch dev activity of [kantv](https://github.com/kan-linux/kantv) and [ggml-qnn](https://github.com/zhouwg/ggml-hexagon/discussions/18)(rename to ggml-hexagon since 2025 March 19)
 - `[2025 Jan 29]` back to Github and llama.cpp community due to DeepSeek-R1
 - `[2024 Jul 18]` completely left Github and llama.cpp community
