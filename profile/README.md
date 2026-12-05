@@ -38,7 +38,7 @@ llama.cpp --> agents
 external --> shell
 external --> apps
 
-shell --> omarchy_desktop_shell
+shell --> kan_desktop_shell
 shell --> noctalia
 
 
@@ -60,7 +60,7 @@ llama.cpp[<a href="https://github.com/kan-linux/ggml-hexagon/discussions/84"    
 
 Hyprland[<a href="https://github.com/kan-linux/Hyprland"         style="text-decoration:none;">Hyprland</a>    </span>];
 
-omarchy_desktop_shell[<a href="https://github.com/kan-linux/omarchy"         style="text-decoration:none;">Omarchy-desktop-shell</a>    </span>];
+kan_desktop_shell[<a href="https://github.com/kan-linux/kan-desktop-shell"         style="text-decoration:none;">kan-desktop-shell</a>    </span>];
 
 noctalia[<a href="https://github.com/kan-linux/noctalia"         style="text-decoration:none;">noctalia</a>    </span>];
 
