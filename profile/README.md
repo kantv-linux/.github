@@ -72,6 +72,22 @@ quickshell[<a href="https://github.com/kan-linux/quickshell"         style="text
 
 ```
 
+### News
+- `[2026 Dec 04]` [Kan-Linux v0.3.5 released](https://github.com/kan-linux/kan/releases/tag/v0.3.5) (weekly version)
+- `[2026 Dec 02]` migrated to this GitHub organization (full transition complete after GitHub’s rename cooldown period, approximately 90 days, when we switch kantv-linux back to kan-linux)
+- `[2026 Nov 28]` [Kan-Linux v0.3.4 released](https://github.com/kan-linux/kan/releases/tag/v0.3.4) (weekly version)
+- `[2026 Nov 21]` [Kan-Linux v0.3.3 released](https://github.com/kan-linux/kan/releases/tag/v0.3.3) (weekly version)
+- `[2026 Nov 14]` [Kan-Linux v0.3.2 released](https://github.com/kan-linux/kan/releases/tag/v0.3.2) (milestone version)
+- `[2026 Nov 09]`Kan-Linux achieved full self-hosting for the first time at 15:20 (UTC+0800) on Nov 09, 2026 
+- `[2026 Nov 07]` [Kan-Linux v0.3.1 released](https://github.com/kan-linux/kan/releases/tag/v0.3.1) (weekly version)
+- `[2026 Oct 31]` [Kan-Linux v0.3.0 released](https://github.com/kan-linux/kan/releases/tag/v0.3.0) (weekly version)
+- `[2026 Oct 24]` [Kan-Linux v0.2.9 released](https://github.com/kan-linux/kan/releases/tag/v0.2.9) (weekly version)
+- `[2026 Oct 18]` archive [kantv](https://github.com/kan-linux/kantv) due to limited development resources
+- `[2026 Oct 17]` [Kan-Linux v0.2.8 released](https://github.com/kan-linux/kan/releases/tag/v0.2.8) (weekly version)
+- `[2026 Oct 10]` [Kan-Linux v0.2.7 released](https://github.com/kan-linux/kan/releases/tag/v0.2.7) (weekly version)
+- `[2026 Oct 01]` [Kan-Linux v0.2.6 released](https://github.com/kan-linux/kan/releases/tag/v0.2.6) (weekly version)
+- `[2026 Sep 17]` re-launch dev activitiy of Kan-Linux
+- `[2026 Sep 14]` first touch with [Omarchy-Linux/Omarchy desktop shell](https://github.com/omacom/omarchy)
 
 ## Quick Start
 
