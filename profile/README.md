@@ -88,6 +88,7 @@ quickshell[<a href="https://github.com/kan-linux/quickshell"         style="text
 - `[2026 Sep 17]` re-launch dev activitiy of Kan-Linux
 - `[2026 Sep 14]` first touch with [Omarchy-Linux/Omarchy desktop shell](https://github.com/omacom/omarchy)
 - `[2025 Feb 12]` create this Github organization
+- `[2019 May 28]` initial Project Kan-Linux
 
 ## Quick Start
 
