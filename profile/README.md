@@ -73,6 +73,7 @@ quickshell[<a href="https://github.com/kan-linux/quickshell"         style="text
 ```
 
 ### News
+- `[2026 Dec 19]` [Kan-Linux v0.8.8 released](https://github.com/kan-linux/kan/releases/tag/v0.8.8) (weekly version)
 - `[2026 Dec 12]` [Kan-Linux v0.3.6 released](https://github.com/kan-linux/kan/releases/tag/v0.3.6) (weekly version)
 - `[2026 Dec 04]` [Kan-Linux v0.3.5 released](https://github.com/kan-linux/kan/releases/tag/v0.3.5) (weekly version)
 - `[2026 Dec 02]` migrated to this GitHub organization (full transition complete after GitHub’s rename cooldown period, approximately 90 days, when we switch kantv-linux back to kan-linux)
