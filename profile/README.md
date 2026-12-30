@@ -73,6 +73,7 @@ quickshell[<a href="https://github.com/kan-linux/quickshell"         style="text
 ```
 
 ### News
+- `[2026 Dec 29]` setup mail server for kan-linux.org
 - `[2026 Dec 26]` [Kan-Linux v0.8.9 released](https://github.com/kan-linux/kan/releases/tag/v0.8.9) (weekly version)
 - `[2026 Dec 19]` [Kan-Linux v0.8.8 released](https://github.com/kan-linux/kan/releases/tag/v0.8.8) (milestone version, weekly version)
 - `[2026 Dec 12]` [Kan-Linux v0.3.6 released](https://github.com/kan-linux/kan/releases/tag/v0.3.6) (weekly version)
